@@ -1,0 +1,21 @@
+{
+  "name": "Petal'e Florals",
+  "short_name": "Petal'e",
+  "description": "Fresh hand-wrapped bouquets, wedding garlands, hampers, and car decor in Deralakatte, Mangalore.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFE347",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.ico",
+      "sizes": "32x32",
+      "type": "image/x-icon"
+    }
+  ]
+}
