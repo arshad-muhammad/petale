@@ -133,6 +133,31 @@ export default function CategoryGalleryModal({ category, initialIndex = 0, onClo
               </div>
             </div>
 
+            {/* Mobile-only filter pills so phone users can switch Photos / Reels easily */}
+            {category.videos.length > 0 && (
+              <div className="flex sm:hidden items-center gap-1.5 px-4 py-2.5 border-b border-[#EFEFEF] bg-[#FAFAFA] shrink-0 overflow-x-auto no-scrollbar">
+                {[
+                  { id: 'all', label: `All (${allItems.length})` },
+                  { id: 'image', label: `Photos (${category.images.length})` },
+                  { id: 'video', label: `Reels (${category.videos.length})` },
+                ].map((tab) => (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    onClick={() => {
+                      setFilter(tab.id);
+                      setViewerIdx(null);
+                    }}
+                    className={`px-3 py-1.5 rounded-full text-[11.5px] font-bold whitespace-nowrap transition-colors ${
+                      filter === tab.id ? 'bg-[#0E0E0E] text-white' : 'bg-white border border-[#E6E6E6] text-[#555]'
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                ))}
+              </div>
+            )}
+
             {/* Inner scrollable gallery grid OR full-size single item viewer */}
             {activeItem ? (
               <div className="relative flex-1 bg-[#0E0E0E] flex items-center justify-center p-4 min-h-[400px]">
@@ -181,7 +206,7 @@ export default function CategoryGalleryModal({ category, initialIndex = 0, onClo
                   <ChevronRight className="w-5 h-5" />
                 </button>
 
-                <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-2 z-10">
+                <div className="absolute bottom-3 sm:bottom-4 inset-x-3 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 flex flex-wrap items-center justify-center gap-2 z-10">
                   <span className="px-3 py-1.5 rounded-full bg-black/65 backdrop-blur-md text-white text-[11.5px] font-semibold">
                     {viewerIdx + 1} / {filteredItems.length}
                   </span>

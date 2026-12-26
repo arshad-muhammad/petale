@@ -149,7 +149,7 @@ export default function InstaBentoSection({ reels, onSelectReel }) {
         </div>
 
         {/* Seamless 12-column asymmetric Bento Grid (zero orphan gaps across breakpoints) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 auto-rows-[230px] md:auto-rows-[255px] gap-4 md:gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 sm:auto-rows-[230px] md:auto-rows-[255px] gap-3.5 sm:gap-4 md:gap-5">
           {/* Tall Hero Reel (4 cols x 2 rows) */}
           {heroReel && (
             <BentoCard
@@ -157,7 +157,7 @@ export default function InstaBentoSection({ reels, onSelectReel }) {
               index={0}
               onOpen={onSelectReel}
               tall
-              className="sm:col-span-2 sm:row-span-2 md:col-span-4 md:row-span-2 min-h-[360px] sm:min-h-0"
+              className="h-[340px] sm:h-auto sm:col-span-2 sm:row-span-2 md:col-span-4 md:row-span-2"
             />
           )}
 
@@ -167,7 +167,7 @@ export default function InstaBentoSection({ reels, onSelectReel }) {
               item={r2}
               index={1}
               onOpen={onSelectReel}
-              className="md:col-span-5"
+              className="h-[220px] sm:h-auto md:col-span-5"
             />
           )}
 
@@ -177,7 +177,7 @@ export default function InstaBentoSection({ reels, onSelectReel }) {
               item={r3}
               index={2}
               onOpen={onSelectReel}
-              className="md:col-span-3"
+              className="h-[220px] sm:h-auto md:col-span-3"
             />
           )}
 
@@ -187,7 +187,7 @@ export default function InstaBentoSection({ reels, onSelectReel }) {
               item={r4}
               index={3}
               onOpen={onSelectReel}
-              className="md:col-span-4"
+              className="h-[220px] sm:h-auto md:col-span-4"
             />
           )}
 
@@ -197,7 +197,7 @@ export default function InstaBentoSection({ reels, onSelectReel }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.16 }}
             transition={{ duration: 0.65, delay: 0.22, ease: BLOOM_EASE }}
-            className="md:col-span-4 rounded-[22px] bg-[#FFE347] paint-grain p-6 md:p-7 flex flex-col justify-between border border-[#0E0E0E]/10 shadow-[0_12px_30px_rgba(14,14,14,0.06)]"
+            className="min-h-[210px] sm:min-h-0 md:col-span-4 rounded-[22px] bg-[#FFE347] paint-grain p-5 sm:p-6 md:p-7 flex flex-col justify-between border border-[#0E0E0E]/10 shadow-[0_12px_30px_rgba(14,14,14,0.06)]"
           >
             <div className="flex items-start justify-between">
               <img
@@ -236,7 +236,7 @@ export default function InstaBentoSection({ reels, onSelectReel }) {
               item={r5}
               index={4}
               onOpen={onSelectReel}
-              className="md:col-span-6"
+              className="h-[220px] sm:h-auto md:col-span-6"
             />
           )}
 
@@ -245,7 +245,7 @@ export default function InstaBentoSection({ reels, onSelectReel }) {
               item={r6}
               index={5}
               onOpen={onSelectReel}
-              className="md:col-span-6"
+              className="h-[220px] sm:h-auto md:col-span-6"
             />
           )}
         </div>

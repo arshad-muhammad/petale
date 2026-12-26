@@ -33,9 +33,9 @@ export default function TypesShowcaseSection({ categories, onOpenGallery }) {
   const customHref = `/custom?category=${encodeURIComponent(active.id)}&ref=${encodeURIComponent(active.images[0] || '')}`;
 
   return (
-    <section
+      <section
       id="collections"
-      className="w-full bg-white py-20 md:py-24 border-b border-[#E6E6E6] scroll-mt-20 overflow-hidden"
+      className="w-full bg-white py-14 md:py-24 border-b border-[#E6E6E6] scroll-mt-20 overflow-hidden"
     >
       <div className="max-w-[1320px] mx-auto px-5 md:px-10">
         {/* Compact Editorial Header */}
@@ -80,7 +80,7 @@ export default function TypesShowcaseSection({ categories, onOpenGallery }) {
         </div>
 
         {/* Interactive Featured Showcase Stage (compact height, zero endless scrolling) */}
-        <div className="rounded-[26px] border border-[#E6E6E6] bg-[#FAFAFA] p-5 md:p-7 mb-5">
+        <div className="rounded-[22px] md:rounded-[26px] border border-[#E6E6E6] bg-[#FAFAFA] p-4 sm:p-5 md:p-7 mb-4 md:mb-5">
           <AnimatePresence mode="wait">
             <motion.div
               key={active.id}
@@ -154,7 +154,7 @@ export default function TypesShowcaseSection({ categories, onOpenGallery }) {
               {/* Right asymmetric mini-collage (real category photos, strictly clamped height!) */}
               <div className="lg:col-span-7 min-w-0">
                 {featuredPhotos.length === 2 ? (
-                  <div className="grid grid-cols-2 gap-3.5 h-[300px] sm:h-[360px] md:h-[390px] overflow-hidden">
+                  <div className="grid grid-cols-2 gap-2.5 md:gap-3.5 h-[240px] sm:h-[340px] md:h-[390px] overflow-hidden">
                     {featuredPhotos.map((src, i) => (
                       <motion.button
                         key={src}
@@ -173,7 +173,7 @@ export default function TypesShowcaseSection({ categories, onOpenGallery }) {
                     ))}
                   </div>
                 ) : (
-                  <div className="grid grid-cols-12 gap-3 md:gap-3.5 h-[300px] sm:h-[360px] md:h-[390px] overflow-hidden">
+                  <div className="grid grid-cols-12 gap-2.5 md:gap-3.5 h-[250px] sm:h-[340px] md:h-[390px] overflow-hidden">
                     {/* Primary tall photo */}
                     <motion.button
                       type="button"

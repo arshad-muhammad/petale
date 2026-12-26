@@ -64,12 +64,12 @@ export default function FooterSection() {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Enter your email"
                   aria-label="Email address for Fresh Insights"
-                  className="flex-1 bg-transparent px-4 py-2 text-[13.5px] text-[#0E0E0E] placeholder:text-[#0E0E0E]/50 focus:outline-none"
+                  className="flex-1 min-w-0 bg-transparent px-3 sm:px-4 py-2 text-[13px] sm:text-[13.5px] text-[#0E0E0E] placeholder:text-[#0E0E0E]/50 focus:outline-none"
                 />
                 <motion.button
                   type="submit"
                   whileTap={{ scale: 0.95 }}
-                  className="h-10 px-6 rounded-full bg-[#0E0E0E] text-white text-[12.5px] font-semibold hover:bg-[#1f1f1f] transition-colors inline-flex items-center gap-1.5 shrink-0"
+                  className="h-10 px-4 sm:px-6 rounded-full bg-[#0E0E0E] text-white text-[12px] sm:text-[12.5px] font-semibold hover:bg-[#1f1f1f] transition-colors inline-flex items-center gap-1.5 shrink-0"
                 >
                   {subscribed ? (
                     <>

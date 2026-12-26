@@ -18,7 +18,7 @@ export default function PromoBannerSection({ onClaimOffer }) {
   return (
     <section
       ref={ref}
-      className="relative w-full min-h-[540px] md:min-h-[680px] overflow-hidden bg-[#93B9DA] flex flex-col justify-end"
+      className="relative w-full min-h-[460px] sm:min-h-[540px] md:min-h-[680px] overflow-hidden bg-[#93B9DA] flex flex-col justify-end"
     >
       {/* Full-bleed dreamy parallax hand holding daisy photograph */}
       <motion.div

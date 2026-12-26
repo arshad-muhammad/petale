@@ -37,18 +37,18 @@ export default function Navbar({ cartCount = 0, onOpenCart }) {
       >
         <nav
           aria-label="Primary navigation"
-          className={`pointer-events-auto relative flex items-center justify-between w-full max-w-[440px] md:max-w-[520px] h-12 md:h-[54px] px-2 rounded-full bg-[#0E0E0E] text-white transition-shadow duration-300 ${
+          className={`pointer-events-auto relative flex items-center justify-between w-full max-w-[380px] sm:max-w-[440px] md:max-w-[520px] h-11 sm:h-12 md:h-[54px] px-1.5 sm:px-2 rounded-full bg-[#0E0E0E] text-white transition-shadow duration-300 ${
             scrolled
               ? 'shadow-[0_14px_34px_rgba(0,0,0,0.28)] ring-1 ring-white/10'
               : 'shadow-[0_10px_28px_rgba(0,0,0,0.18)]'
           }`}
         >
           {/* Left group: circular Petal'e logo + white cart bag button */}
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <Link
               href="/#top"
               aria-label="Petal'e Home"
-              className="w-9 h-9 md:w-10 md:h-10 rounded-full overflow-hidden ring-1 ring-white/25 hover:ring-[#FFE347] transition-all shrink-0 block"
+              className="w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full overflow-hidden ring-1 ring-white/25 hover:ring-[#FFE347] transition-all shrink-0 block"
             >
               <img
                 src="https://res.cloudinary.com/r1pgbw4a/image/upload/f_auto,q_auto/v1798300020/petale/logo.png"
@@ -62,15 +62,15 @@ export default function Navbar({ cartCount = 0, onOpenCart }) {
                 type="button"
                 onClick={onOpenCart}
                 aria-label={`Open bouquet bag (${cartCount} items)`}
-                className="relative flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-full bg-white text-[#0E0E0E] hover:bg-[#FFE347] transition-colors duration-200 group"
+                className="relative flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full bg-white text-[#0E0E0E] hover:bg-[#FFE347] transition-colors duration-200 group"
               >
-                <ShoppingBag className="w-4 h-4 transition-transform group-hover:scale-110" strokeWidth={2.2} />
+                <ShoppingBag className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform group-hover:scale-110" strokeWidth={2.2} />
                 {cartCount > 0 && (
                   <motion.span
                     key={cartCount}
                     initial={{ scale: 0 }}
                     animate={{ scale: 1 }}
-                    className="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-[#FFE347] text-[#0E0E0E] text-[10px] font-extrabold flex items-center justify-center ring-2 ring-[#0E0E0E]"
+                    className="absolute -top-1 -right-1 min-w-[17px] h-[17px] px-1 rounded-full bg-[#FFE347] text-[#0E0E0E] text-[9.5px] font-extrabold flex items-center justify-center ring-2 ring-[#0E0E0E]"
                   >
                     {cartCount}
                   </motion.span>
@@ -80,17 +80,17 @@ export default function Navbar({ cartCount = 0, onOpenCart }) {
               <Link
                 href="/custom"
                 aria-label="Custom Bouquet Studio"
-                className="relative flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-full bg-[#FFE347] text-[#0E0E0E] hover:bg-white transition-colors duration-200"
+                className="relative flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full bg-[#FFE347] text-[#0E0E0E] hover:bg-white transition-colors duration-200"
               >
-                <SlidersHorizontal className="w-4 h-4" strokeWidth={2.2} />
+                <SlidersHorizontal className="w-3.5 h-3.5 sm:w-4 sm:h-4" strokeWidth={2.2} />
               </Link>
             )}
           </div>
 
-          {/* Centered clean brand wordmark */}
+          {/* Centered clean brand wordmark (shifted slightly on narrow mobile for breathing room) */}
           <Link
             href="/#top"
-            className="absolute left-1/2 -translate-x-1/2 font-sans font-extrabold tracking-[0.22em] text-[13px] md:text-[14px] uppercase text-white hover:text-[#FFE347] transition-colors select-none whitespace-nowrap"
+            className="absolute left-[54%] sm:left-1/2 -translate-x-1/2 font-sans font-extrabold tracking-[0.18em] sm:tracking-[0.22em] text-[12px] sm:text-[13px] md:text-[14px] uppercase text-white hover:text-[#FFE347] transition-colors select-none whitespace-nowrap"
           >
             PETAL&apos;E
           </Link>
@@ -100,9 +100,9 @@ export default function Navbar({ cartCount = 0, onOpenCart }) {
             type="button"
             onClick={() => setMenuOpen(true)}
             aria-label="Open menu"
-            className="flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-full bg-white text-[#0E0E0E] hover:bg-[#FFE347] transition-colors duration-200 group"
+            className="flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full bg-white text-[#0E0E0E] hover:bg-[#FFE347] transition-colors duration-200 group"
           >
-            <Menu className="w-4 h-4 transition-transform group-hover:scale-110" strokeWidth={2.2} />
+            <Menu className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform group-hover:scale-110" strokeWidth={2.2} />
           </button>
         </nav>
       </motion.header>

@@ -41,13 +41,13 @@ export default function AboutSection() {
     >
       <div className="max-w-[1320px] mx-auto grid grid-cols-1 lg:grid-cols-12">
         {/* Left photographic column framed by subtle editorial hairline */}
-        <div className="lg:col-span-6 p-6 md:p-10 lg:p-12 lg:border-r border-[#E6E6E6] flex items-center justify-center">
+        <div className="lg:col-span-6 p-4 sm:p-6 md:p-10 lg:p-12 lg:border-r border-[#E6E6E6] flex items-center justify-center">
           <motion.div
             initial={{ opacity: 0, scale: 0.95, y: 20 }}
             whileInView={{ opacity: 1, scale: 1, y: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.85, ease: BLOOM_EASE }}
-            className="relative w-full aspect-[4/4.6] max-h-[600px] rounded-[24px] overflow-hidden group shadow-[0_18px_46px_rgba(14,14,14,0.08)]"
+            className="relative w-full aspect-[4/4.6] max-h-[520px] md:max-h-[600px] rounded-[20px] md:rounded-[24px] overflow-hidden group shadow-[0_18px_46px_rgba(14,14,14,0.08)]"
           >
             <img
               src="https://res.cloudinary.com/r1pgbw4a/image/upload/f_auto,q_auto/v1798299958/petale/about-us-img.jpg"
@@ -60,24 +60,24 @@ export default function AboutSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.35, duration: 0.6, ease: BLOOM_EASE }}
-              className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3 bg-white/92 backdrop-blur-md rounded-2xl px-3.5 py-3 text-[#0E0E0E]"
+              className="absolute bottom-3 left-3 right-3 md:bottom-4 md:left-4 md:right-4 flex items-center justify-between gap-2.5 md:gap-3 bg-white/92 backdrop-blur-md rounded-2xl px-3 py-2.5 md:px-3.5 md:py-3 text-[#0E0E0E]"
             >
-              <div className="flex items-center gap-3 min-w-0">
+              <div className="flex items-center gap-2.5 md:gap-3 min-w-0">
                 <img
                   src="https://res.cloudinary.com/r1pgbw4a/image/upload/f_auto,q_auto/v1798300020/petale/logo.png"
                   alt="Petal'e emblem"
-                  className="w-10 h-10 rounded-full object-cover ring-1 ring-[#0E0E0E]/15 shrink-0"
+                  className="w-9 h-9 md:w-10 md:h-10 rounded-full object-cover ring-1 ring-[#0E0E0E]/15 shrink-0"
                 />
                 <div className="min-w-0">
-                  <p className="text-[10.5px] font-bold uppercase tracking-[0.12em] text-[#6B6B6B] truncate">
+                  <p className="text-[10px] md:text-[10.5px] font-bold uppercase tracking-[0.11em] md:tracking-[0.12em] text-[#6B6B6B] truncate">
                     NM Complex · University Rd
                   </p>
-                  <p className="text-[13px] font-bold truncate">
+                  <p className="text-[12px] md:text-[13px] font-bold leading-snug line-clamp-2 md:truncate">
                     Opp. Badriya Jumah Masjid, Deralakatte
                   </p>
                 </div>
               </div>
-              <span className="shrink-0 px-2.5 py-1 rounded-full bg-[#FFE347] text-[12px] font-extrabold">
+              <span className="shrink-0 px-2 py-1 md:px-2.5 rounded-full bg-[#FFE347] text-[11.5px] md:text-[12px] font-extrabold">
                 ★ 4.9
               </span>
             </motion.div>
@@ -85,9 +85,9 @@ export default function AboutSection() {
         </div>
 
         {/* Right About Us editorial list column */}
-        <div className="lg:col-span-6 p-6 md:p-10 lg:p-14 flex flex-col justify-center">
+        <div className="lg:col-span-6 p-5 sm:p-6 md:p-10 lg:p-14 flex flex-col justify-center">
           <BloomReveal>
-            <h2 className="text-[36px] md:text-[46px] font-extrabold tracking-[-0.03em] leading-[1.05] text-[#0E0E0E] mb-8 md:mb-10">
+            <h2 className="text-[30px] sm:text-[36px] md:text-[46px] font-extrabold tracking-[-0.03em] leading-[1.05] text-[#0E0E0E] mb-6 md:mb-10">
               About Us
             </h2>
           </BloomReveal>

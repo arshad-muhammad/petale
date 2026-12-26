@@ -356,7 +356,7 @@ export default function CustomOrderStudio() {
                   <Flower2 className="w-3.5 h-3.5" />
                   Custom Order Studio
                 </span>
-                <h1 className="text-[36px] md:text-[50px] font-extrabold tracking-[-0.03em] leading-[1.03] text-[#0E0E0E]">
+                <h1 className="text-[30px] sm:text-[36px] md:text-[50px] font-extrabold tracking-[-0.03em] leading-[1.03] text-[#0E0E0E]">
                   Build Your Dream Bouquet
                 </h1>
               </div>
@@ -699,7 +699,7 @@ export default function CustomOrderStudio() {
                     Paste Instagram / Pinterest / Image Link (Optional)
                   </label>
                   <div className="flex gap-2">
-                    <div className="flex-1 flex items-center gap-2 rounded-full border border-[#E6E6E6] bg-[#FAFAFA] px-4 focus-within:border-[#0E0E0E]">
+                    <div className="flex-1 min-w-0 flex items-center gap-2 rounded-full border border-[#E6E6E6] bg-[#FAFAFA] px-3.5 sm:px-4 focus-within:border-[#0E0E0E]">
                       <Link2 className="w-4 h-4 text-[#6B6B6B] shrink-0" />
                       <input
                         id="ref-link"
@@ -716,13 +716,13 @@ export default function CustomOrderStudio() {
                           }
                         }}
                         placeholder="https://instagram.com/reel/..."
-                        className="flex-1 h-11 bg-transparent text-[13px] focus:outline-none"
+                        className="flex-1 min-w-0 h-11 bg-transparent text-[13px] focus:outline-none"
                       />
                     </div>
                     <button
                       type="button"
                       onClick={addLink}
-                      className="h-11 px-5 rounded-full bg-[#0E0E0E] text-white text-[12.5px] font-bold inline-flex items-center gap-1 hover:bg-[#FFE347] hover:text-[#0E0E0E] transition-colors shrink-0"
+                      className="h-11 px-4 sm:px-5 rounded-full bg-[#0E0E0E] text-white text-[12.5px] font-bold inline-flex items-center gap-1 hover:bg-[#FFE347] hover:text-[#0E0E0E] transition-colors shrink-0"
                     >
                       <Plus className="w-4 h-4" />
                       Add
